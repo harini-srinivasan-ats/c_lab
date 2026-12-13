@@ -30,7 +30,7 @@ int main()
 
     return 0;
 }
-
+//
 OUTPUT
 Enter the number of elements: 5
 Enter 5 elements:
